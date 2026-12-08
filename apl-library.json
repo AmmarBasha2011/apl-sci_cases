@@ -1,0 +1,20 @@
+{
+  "name": "sci_cases",
+  "package": "sci-cases",
+  "version": "1.0.0",
+  "title": "مكتبة sci_cases — مكتبة sci_cases للغة APL للغة APL",
+  "description": "مكتبة sci_cases للغة APL. كلمات عربية للغة APL تلف حزمة sci_cases.",
+  "entry": "sci_cases_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sci-cases"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sci_cases"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sci_cases"
+}
